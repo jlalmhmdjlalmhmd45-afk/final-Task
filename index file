@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي البحثي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>مرحباً بكم في موقعي البحثي</h1>
+        <p>موقع يقدم معلومات مفيدة للجميع</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>مقدمة</h2>
+            <p>
+                أهلاً بكم في موقعي البحثي، الذي يهدف إلى
+                تقديم المعلومات بطريقة سهلة ومنظمة.
+            </p>
+        </section>
+
+        <section>
+            <h2>أهداف الموقع</h2>
+            <p>
+                يهدف الموقع إلى نشر المعرفة وتقديم
+                المعلومات المفيدة للزوار.
+            </p>
+        </section>
+
+        <section>
+            <h2>التفاعل مع الموقع</h2>
+
+            <button onclick="welcomeMessage()">
+                اضغط للترحيب
+            </button>
+
+            <p id="message"></p>
+
+            <button onclick="changeBackground()">
+                تغيير لون الخلفية
+            </button>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>شكراً لزيارتكم موقعنا البحثي</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
